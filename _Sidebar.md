@@ -1,1 +1,2 @@
-[CSE327.pdf](https://github.com/farzanasrahman/Stockify/files/12412430/CSE327.pdf)
+
+[SRS.pdf](https://github.com/farzanasrahman/Stockify/files/12412441/SRS.pdf)
