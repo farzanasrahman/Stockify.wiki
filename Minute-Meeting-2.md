@@ -1,133 +1,135 @@
-<h1 style="margin-top:0pt; margin-bottom:0pt; text-align:center; line-height:115%; font-size:28pt;"><strong>Meeting Minute 2</strong></h1>
-<p style="margin-top:0pt; margin-bottom:0pt;">&nbsp;</p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><br></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Date/Location: 18-Sep-2023, Discord</span></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Attendees:&nbsp;</span></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tanzim Farhan (TZ)</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Farzana Sadia Rahman (FS)</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Khandaker Menon Zaman Pranto (KM)</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Tasnova Tabassum Apsara (TS)</span></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Start Time: 12:00am</span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><br></span><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">End Time: 2:00am</span></p>
-<h3 style="margin-top:0pt; margin-bottom:0pt; line-height:115%; font-size:24pt;"><strong>Decisions:</strong></h3>
-<p style="margin-top:0pt; margin-bottom:0pt; line-height:115%; font-size:24pt;"><strong>&nbsp;</strong></p>
-<ul type="disc" style="margin:0pt; padding-left:0pt;">
-<ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;">
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Python standard format for coding will be used as Coding standard for the project.</span></p>
-    </li>
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Documentation tool: Sphinx</span></p>
-    </li>
-</ul>
-<h3 style="margin-top:0pt; margin-bottom:0pt; line-height:115%; font-size:24pt;"><strong>Actions:</strong></h3>
+<p style="color:#ffffff;background-color:#ffffff;"><strong><u><span style="color:#1f2328;font-size:17pt;"><h1>Minute Meeting 1:</h1></span></u></strong></p>
+<p style="color:#ffffff;background-color:#ffffff;"><br></p>
+<p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Date/Location: 18-Sep-2023, Discord</span></p>
+<p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Attendees:&nbsp;</span></p>
+<p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Tanzim Farhan (TZ)</span><span style="color:#1f2328;font-size:12pt;"><br></span><span style="color:#1f2328;font-size:12pt;">Farzana Sadia Rahman (FS)</span><span style="color:#1f2328;font-size:12pt;"><br></span><span style="color:#1f2328;font-size:12pt;">Khandaker Menon Zaman Pranto (KM)</span><span style="color:#1f2328;font-size:12pt;"><br></span><span style="color:#1f2328;font-size:12pt;">Tasnova Tabassum Apsara (TS)</span></p>
+<p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Start Time: 12:00am</span><span style="color:#1f2328;font-size:12pt;"><br></span><span style="color:#1f2328;font-size:12pt;">End Time: 2:00am</span></p>
+<p style="color:#ffffff;background-color:#ffffff;"><strong><u><span style="color:#1f2328;font-size:17pt;"><h2>Decisions:</h2></span></u></strong></p>
 <p><br></p>
-<ul style="margin-top:0;margin-bottom:0;padding-inline-start:48px;">
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Complete Use case diagram.</span></p>
+<ul>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Python standard format for coding will be used as Coding standard for the project.</span></p>
     </li>
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Complete Sequence diagrams.</span></p>
-    </li>
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Complete UI draft for each feature.</span></p>
-    </li>
-    <li dir="ltr" style="list-style-type:disc;font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1">
-        <p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Complete Class Diagram</span></p>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Documentation tool: Sphinx</span></p>
     </li>
 </ul>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:3pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><br></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:-9pt 0pt 0pt 0pt;"><br></p>
-<div dir="ltr" style="margin-left:0pt;" align="left">
-    <table style="border:none;border-collapse:collapse;">
+<p><br></p>
+<p><strong><u><span style="color:#1f2328;background-color:#ffffff;font-size:17pt;"><h2>Actions:</h2></span></u></strong></p>
+<p><br></p>
+<ul>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Complete Use case diagram.</span></p>
+    </li>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Complete Sequence diagrams.</span></p>
+    </li>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Complete UI draft for each feature.</span></p>
+    </li>
+    <li style="list-style-type:disc;color:#1f2328;font-size:12pt;">
+        <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Complete Class Diagram</span></p>
+    </li>
+</ul>
+<p style="color:#ffffff;background-color:#ffffff;"><br></p>
+<p style="color:#ffffff;background-color:#ffffff;"><br></p>
+<div align="left">
+    <table>
         <tbody>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Action</span></p>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><strong><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Action</span></strong></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Allocated team members</span></p>
+                <td>
+                    <p style="text-align: center;"><strong><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Allocated team members</span></strong></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Deadline</span></p>
-                </td>
-            </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Use Case Diagram</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">KM</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
+                <td>
+                    <p style="text-align: center;"><strong><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Deadline</span></strong></p>
                 </td>
             </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Sequence Diagram</span></p>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Use Case Diagram</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">TZ,FS,KM,TS</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">KM</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
-                </td>
-            </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Class Diagram</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">TZ,FS</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
                 </td>
             </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Draft UI for feature &ldquo;Search Stock&rdquo;</span></p>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Sequence Diagram</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">TZ</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">TZ,FS,KM,TS</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
-                </td>
-            </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Draft UI for feature &ldquo;Price Prediction&rdquo;</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">KM</span></p>
-                </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
                 </td>
             </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Draft UI for feature &ldquo;Buy Stock&rdquo;</span></p>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Class Diagram</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">TS</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">TZ,FS</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
                 </td>
             </tr>
-            <tr style="height:0pt;">
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Draft UI for feature &ldquo;Sell Stock&rdquo;</span></p>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Draft UI for feature &ldquo;Search Stock&rdquo;</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">FS</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">TZ</span></p>
                 </td>
-                <td style="border-left:solid #000000 1pt;border-right:solid #000000 1pt;border-bottom:solid #000000 1pt;border-top:solid #000000 1pt;vertical-align:top;padding:5pt 5pt 5pt 5pt;overflow:hidden;overflow-wrap:break-word;">
-                    <p dir="ltr" style="line-height:1.2;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#1f2328;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">25/09/23</span></p>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Draft UI for feature &ldquo;Price Prediction&rdquo;</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">KM</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Draft UI for feature &ldquo;Buy Stock&rdquo;</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">TS</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">Draft UI for feature &ldquo;Sell Stock&rdquo;</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">FS</span></p>
+                </td>
+                <td>
+                    <p style="text-align: center;"><span style="color:#1f2328;background-color:#ffffff;font-size:12pt;">25/09/23</span></p>
                 </td>
             </tr>
         </tbody>
     </table>
 </div>
-<p dir="ltr" style="line-height:1.38;text-align: center;background-color:#ffffff;margin-top:3pt;margin-bottom:0pt;padding:0pt 0pt 12pt 0pt;"><br></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:0pt;padding:-9pt 0pt 12pt 0pt;"><br></p>
-<p dir="ltr" style="line-height:1.38;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;padding:-9pt 0pt 0pt 0pt;"><br></p>
+<p style="text-align: center;color:#ffffff;background-color:#ffffff;"><br></p>
+<p style="color:#ffffff;background-color:#ffffff;"><br></p>
+<p style="color:#ffffff;background-color:#ffffff;"><br></p>
+<p><br></p>
+<p><br></p>
+<p><br></p>
