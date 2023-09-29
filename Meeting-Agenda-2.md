@@ -1,4 +1,4 @@
-<p><strong><span style="font-size:13.999999999999998pt;"><h1>Meeting Agenda 2:</h1></span></strong></p>
+
 <p><br></p>
 <p><span style="font-size:12pt;">Date/Location: 18-Sep-2023, Discord</span></p>
 <p><br></p>
