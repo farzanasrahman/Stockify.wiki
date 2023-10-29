@@ -1,4 +1,4 @@
-<p style="color:#ffffff;background-color:#ffffff;"><strong><u><span style="color:#1f2328;font-size:17pt;"><h1>Minute Meeting 1:</h1></span></u></strong></p>
+<p style="color:#ffffff;background-color:#ffffff;"><strong><u><span style="color:#1f2328;font-size:17pt;"><h1>Minute Meeting 2:</h1></span></u></strong></p>
 <p style="color:#ffffff;background-color:#ffffff;"><br></p>
 <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Date/Location: 18-Sep-2023, Discord</span></p>
 <p style="color:#ffffff;background-color:#ffffff;"><span style="color:#1f2328;font-size:12pt;">Attendees:&nbsp;</span></p>
